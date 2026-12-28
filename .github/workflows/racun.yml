@@ -1,0 +1,38 @@
+name: Dnevni racun
+
+on:
+  schedule:
+    - cron: "17 4 * * *"      # svakog dana oko 5-6 ujutru po beogradskom vremenu
+  workflow_dispatch:           # dugme "Run workflow" za rucno pokretanje
+  push:
+    branches: [main]
+    paths: ["racun.py", "racun.html", ".github/workflows/racun.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: racun
+  cancel-in-progress: false
+
+jobs:
+  crtaj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Pripremi Python
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          "$RUNNER_TEMP/py/bin/pip" install --quiet "pillow>=11,<14"
+      - name: Nacrtaj racun
+        run: |
+          "$RUNNER_TEMP/py/bin/python" racun.py
+      - name: Sacuvaj slike
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 1-anime.gif 2-manga.png 3-instagram.png
+          git diff --cached --quiet && { echo "Nema promena"; exit 0; }
+          git commit --quiet -m "Racun $(TZ=Europe/Belgrade date +%d.%m.%Y)"
+          git push --quiet

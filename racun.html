@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Anteiku</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=block">
+<style>
+*{margin:0;box-sizing:border-box}body{background:#121212;width:798px;font-family:Archivo}
+.strana{position:relative;width:798px;background:#c4182f;overflow:hidden;color:#eef1f5}
+.strana>svg{position:absolute;left:0;top:0}
+.v{position:absolute;left:36px;font-weight:900;font-size:56px;line-height:56px;letter-spacing:-.03em}
+.s{position:absolute;left:36px;font-weight:600;font-size:22px;line-height:28px;font-stretch:92%;white-space:nowrap}
+.z{display:inline-block;flex:none;width:18px;height:18px;border-radius:5px;box-shadow:0 0 0 4px #130e1a}
+.strana{height:968px}
+.rac{position:absolute;left:36px;top:-24px;width:456px;height:950px;padding:40px 36px 0;color:#130e1a;transform:rotate(-1.2deg);filter:drop-shadow(12px 14px 0 #8d0f21)}
+.rac:before{content:"";position:absolute;inset:0;background:#eef1f5;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),95% 100%,90% calc(100% - 16px),85% 100%,80% calc(100% - 16px),75% 100%,70% calc(100% - 16px),65% 100%,60% calc(100% - 16px),55% 100%,50% calc(100% - 16px),45% 100%,40% calc(100% - 16px),35% 100%,30% calc(100% - 16px),25% 100%,20% calc(100% - 16px),15% 100%,10% calc(100% - 16px),5% 100%,0 calc(100% - 16px))}
+.rac>*{position:relative}.ime{font-weight:900;font-stretch:125%;font-size:64px;line-height:64px;letter-spacing:-.045em}
+.mes{display:flex;justify-content:space-between;font-weight:600;font-size:22px;line-height:32px;font-stretch:92%}
+.crt{height:0;border-top:3px dashed #130e1a;margin:11px 0}
+.nas{font-weight:900;font-size:44px;line-height:48px;letter-spacing:-.03em;margin-bottom:4px}
+.st{display:flex;align-items:center;gap:14px;font-size:24px;line-height:32px;font-weight:600;font-stretch:92%}.st b{margin-left:auto;font-weight:800;font-variant-numeric:tabular-nums}
+.uk{margin-top:6px;display:flex;justify-content:space-between;font-weight:900;font-size:32px;line-height:40px;letter-spacing:-.02em}
+.tr{display:flex;gap:2px;height:44px;background:#130e1a;padding:4px;border-radius:8px;margin:8px 0 6px}.tr span{border-radius:4px;min-width:4px}
+.mali{display:flex;justify-content:space-between;font-weight:600;font-size:22px;line-height:28px;font-stretch:92%}
+</style>
+<div class="strana"><svg width="798" height="968" viewBox="0 0 798 968" id="sv"></svg>
+<div class="rac" id="rac"></div>
+<div class="v" style="left:530px;top:868px;font-size:44px;line-height:48px">Instagram</div><div class="s" style="left:532px;top:918px">@animemotivation25</div></div>
+<script>
+const ST=/*PODACI*/null;   // brojeve upisuje racun.py
+// solja gledana odozgo, r = spoljni polumer solje ; oko = sa zenicom
+function solja(cx,cy,r,o={}){const k=r/204;let sd=o.seme||7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647,R=(a,b)=>a+(b-a)*rnd();let h='';
+ const ur=o.rucka??64,dl=o.duz??112,X=v=>cx+v*k,Y=v=>cy+v*k;
+ h+=`<g transform="rotate(${ur} ${cx} ${cy})"><rect x="${X(170)}" y="${Y(-26)}" width="${dl*k}" height="${60*k}" rx="${30*k}" fill="none" stroke="#b9c1cd" stroke-width="${28*k}"/><rect x="${X(170)}" y="${Y(-32)}" width="${dl*k}" height="${60*k}" rx="${30*k}" fill="none" stroke="#fff" stroke-width="${24*k}"/></g>`;
+ h+=`<circle cx="${X(8)}" cy="${Y(12)}" r="${206*k}" fill="#b9c1cd"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff"/><circle cx="${cx}" cy="${cy}" r="${186*k}" fill="#d5dbe4"/><circle cx="${cx}" cy="${cy}" r="${180*k}" fill="#0b0408"/>`;
+ if(o.oko!==false){for(let i=0;i<26;i++){let a=i/26*6.283+R(-.1,.1),q=176,d=`M${X(Math.cos(a)*q)} ${Y(Math.sin(a)*q)}`;const n=4+Math.floor(rnd()*4);for(let j=0;j<n;j++){q-=R(9,17);a+=R(-.09,.09);d+=`L${X(Math.cos(a)*q).toFixed(1)} ${Y(Math.sin(a)*q).toFixed(1)}`}h+=`<path d="${d}" fill="none" stroke="#c4182f" stroke-width="${(R(1.6,3.6)*Math.max(k,.7)).toFixed(1)}" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/>`}
+ h+=`<g class="iris" data-c="${cx},${cy}"><circle cx="${cx}" cy="${cy}" r="${86*k}" fill="url(#ir)"/>`;for(let i=0;i<72;i++){const a=i/72*6.283,r1=R(34,46),r2=R(66,84);h+=`<path d="M${X(Math.cos(a)*r1)} ${Y(Math.sin(a)*r1)}L${X(Math.cos(a)*r2)} ${Y(Math.sin(a)*r2)}" stroke="${i%3?'#ff6a7d':'#5a0713'}" stroke-width="${1.6*k}" opacity=".55"/>`}
+ h+=`</g><circle class="zen" data-r="${33*k}" cx="${cx}" cy="${cy}" r="${33*k}" fill="#0b0408"/><path d="M${X(-52)} ${Y(-58)}a${78*k} ${78*k} 0 0 1 ${44*k} ${-20*k}l${3*k} ${17*k}a${60*k} ${60*k} 0 0 0 ${-34*k} ${15*k}z" fill="#fff" opacity=".92"/>`}
+ h+=`<path d="M${X(-150)} ${Y(-62)}a${162*k} ${162*k} 0 0 1 ${70*k} ${-80*k}" fill="none" stroke="#eef1f5" stroke-width="${7*k}" stroke-linecap="round" opacity=".5"/>`;return h}
+const DEF='<defs><radialGradient id="ir"><stop offset="0" stop-color="#2a0208"/><stop offset=".3" stop-color="#7d0a1a"/><stop offset=".62" stop-color="#ff2340"/><stop offset=".86" stop-color="#d3142d"/><stop offset="1" stop-color="#5a0713"/></radialGradient></defs>';
+const cx=640,cy=270,q=262;
+sv.innerHTML=DEF+`<circle cx="${cx+14}" cy="${cy+20}" r="${q+4}" fill="#8d0f21"/><circle cx="${cx}" cy="${cy}" r="${q}" fill="#eef1f5"/><circle cx="${cx}" cy="${cy}" r="${q-12}" fill="none" stroke="#c4182f" stroke-width="4"/>`+solja(cx,cy,176,{duz:90,rucka:75});
+const deo=(n,D)=>`<div class="nas">${n}</div>`+D.d.map(x=>`<div class="st"><span class="z" style="background:${x.c}"></span>${x.n}<b>${x.v.toLocaleString('en-US')}</b></div>`).join('')+`<div class="uk"><span>Total</span><span>${D.t.toLocaleString('en-US')}</span></div><div class="tr">${D.d.filter(x=>x.v).map(x=>`<span style="flex:${x.v} 1 0;background:${x.c}"></span>`).join('')}</div><div class="mali"><span>${D.dani} days</span><span>Mean score ${D.prosek}</span></div>`;
+rac.innerHTML=`<div class="ime">Anteiku</div><div class="mes"><span>25th ward branch</span><span>${ST.datum}</span></div><div class="crt"></div>${deo('Anime list',ST.anime)}<div class="crt"></div>${deo('Manga list',ST.manga)}<div class="crt"></div><div class="mes"><span>Thank you, come back hungry</span></div>`;
+// kadar animacije zenice dolazi iz adrese: racun.html#3
+const Z=[0,.25,.7,1,.92,1,.75,.45,.2,.06],v=Z[+location.hash.slice(1)||0];
+document.querySelectorAll('.zen').forEach(e=>e.setAttribute('r',e.dataset.r*(1+v*.64)));
+document.querySelectorAll('.iris').forEach(e=>{const [x,y]=e.dataset.c.split(',').map(Number);e.setAttribute('transform',`translate(${x} ${y}) scale(${1+v*.14}) translate(${-x} ${-y})`)});
+document.fonts.load('900 40px Archivo').then(f=>document.body.dataset.font=f.length?'ok':'nema');
+</script></html>
