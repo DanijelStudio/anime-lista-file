@@ -10,7 +10,7 @@ from PIL import Image, ImageChops
 
 PROFIL = "animemotivatio25"
 OVDE = Path(__file__).resolve().parent
-SIRINA, VISINA, REZ1, REZ2 = 798, 968, 498, 858
+SIRINA, VISINA, REZ1, REZ2 = 798, 720, 384, 644
 TRAJANJE = [2800, 60, 60, 210, 90, 620, 80, 80, 80, 80]      # kadrovi zenice, u ms
 BOJE = ["#4fb884", "#e6bd55", "#5b8def", "#dc2f48", "#eef1f5"]
 NAZIVI = {"anime": ["Watching", "On hold", "Completed", "Dropped", "Plan to watch"],

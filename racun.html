@@ -6,22 +6,21 @@
 .strana>svg{position:absolute;left:0;top:0}
 .v{position:absolute;left:36px;font-weight:900;font-size:56px;line-height:56px;letter-spacing:-.03em}
 .s{position:absolute;left:36px;font-weight:600;font-size:22px;line-height:28px;font-stretch:92%;white-space:nowrap}
-.z{display:inline-block;flex:none;width:18px;height:18px;border-radius:5px;box-shadow:0 0 0 4px #130e1a}
-.strana{height:968px}
-.rac{position:absolute;left:36px;top:-24px;width:456px;height:950px;padding:40px 36px 0;color:#130e1a;transform:rotate(-1.2deg);filter:drop-shadow(12px 14px 0 #8d0f21)}
+.z{display:inline-block;flex:none;width:16px;height:16px;border-radius:4px;box-shadow:0 0 0 3px #130e1a}
+.strana{height:720px}
+.rac{position:absolute;left:36px;top:-24px;width:456px;height:732px;padding:36px 36px 0;color:#130e1a;transform:rotate(-1.2deg);filter:drop-shadow(12px 14px 0 #8d0f21)}
 .rac:before{content:"";position:absolute;inset:0;background:#eef1f5;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),95% 100%,90% calc(100% - 16px),85% 100%,80% calc(100% - 16px),75% 100%,70% calc(100% - 16px),65% 100%,60% calc(100% - 16px),55% 100%,50% calc(100% - 16px),45% 100%,40% calc(100% - 16px),35% 100%,30% calc(100% - 16px),25% 100%,20% calc(100% - 16px),15% 100%,10% calc(100% - 16px),5% 100%,0 calc(100% - 16px))}
-.rac>*{position:relative}.ime{font-weight:900;font-stretch:125%;font-size:64px;line-height:64px;letter-spacing:-.045em}
-.mes{display:flex;justify-content:space-between;font-weight:600;font-size:22px;line-height:32px;font-stretch:92%}
-.crt{height:0;border-top:3px dashed #130e1a;margin:11px 0}
-.nas{font-weight:900;font-size:44px;line-height:48px;letter-spacing:-.03em;margin-bottom:4px}
-.st{display:flex;align-items:center;gap:14px;font-size:24px;line-height:32px;font-weight:600;font-stretch:92%}.st b{margin-left:auto;font-weight:800;font-variant-numeric:tabular-nums}
-.uk{margin-top:6px;display:flex;justify-content:space-between;font-weight:900;font-size:32px;line-height:40px;letter-spacing:-.02em}
-.tr{display:flex;gap:2px;height:44px;background:#130e1a;padding:4px;border-radius:8px;margin:8px 0 6px}.tr span{border-radius:4px;min-width:4px}
-.mali{display:flex;justify-content:space-between;font-weight:600;font-size:22px;line-height:28px;font-stretch:92%}
+.rac>*{position:relative}.ime{font-weight:900;font-stretch:125%;font-size:56px;line-height:52px;letter-spacing:-.045em}
+.mes{display:flex;justify-content:space-between;font-weight:600;font-size:22px;line-height:28px;font-stretch:92%}
+.crt{height:0;border-top:3px dashed #130e1a;margin:8px 0}
+.nas{display:flex;justify-content:space-between;align-items:baseline;font-weight:900;font-size:40px;line-height:44px;letter-spacing:-.03em}.nas b{font-size:28px;font-weight:900;letter-spacing:-.02em}
+.st{display:flex;align-items:center;gap:14px;font-size:24px;line-height:28px;font-weight:600;font-stretch:92%}.st b{margin-left:auto;font-weight:800;font-variant-numeric:tabular-nums}
+.tr{display:flex;gap:2px;height:32px;background:#130e1a;padding:4px;border-radius:8px;margin:8px 0 4px}.tr span{border-radius:4px;min-width:4px}
+.mali{display:flex;justify-content:space-between;font-weight:600;font-size:22px;line-height:24px;font-stretch:92%}
 </style>
-<div class="strana"><svg width="798" height="968" viewBox="0 0 798 968" id="sv"></svg>
+<div class="strana"><svg width="798" height="720" viewBox="0 0 798 720" id="sv"></svg>
 <div class="rac" id="rac"></div>
-<div class="v" style="left:530px;top:868px;font-size:44px;line-height:48px">Instagram</div><div class="s" style="left:532px;top:918px">@animemotivation25</div></div>
+<div class="v" style="left:530px;top:648px;font-size:36px;line-height:36px">Instagram</div><div class="s" style="left:532px;top:684px">@animemotivation25</div></div>
 <script>
 const ST=/*PODACI*/null;   // brojeve upisuje racun.py
 // solja gledana odozgo, r = spoljni polumer solje ; oko = sa zenicom
@@ -36,7 +35,7 @@ function solja(cx,cy,r,o={}){const k=r/204;let sd=o.seme||7;const rnd=()=>(sd=(s
 const DEF='<defs><radialGradient id="ir"><stop offset="0" stop-color="#2a0208"/><stop offset=".3" stop-color="#7d0a1a"/><stop offset=".62" stop-color="#ff2340"/><stop offset=".86" stop-color="#d3142d"/><stop offset="1" stop-color="#5a0713"/></radialGradient></defs>';
 const cx=640,cy=270,q=262;
 sv.innerHTML=DEF+`<circle cx="${cx+14}" cy="${cy+20}" r="${q+4}" fill="#8d0f21"/><circle cx="${cx}" cy="${cy}" r="${q}" fill="#eef1f5"/><circle cx="${cx}" cy="${cy}" r="${q-12}" fill="none" stroke="#c4182f" stroke-width="4"/>`+solja(cx,cy,176,{duz:90,rucka:75});
-const deo=(n,D)=>`<div class="nas">${n}</div>`+D.d.map(x=>`<div class="st"><span class="z" style="background:${x.c}"></span>${x.n}<b>${x.v.toLocaleString('en-US')}</b></div>`).join('')+`<div class="uk"><span>Total</span><span>${D.t.toLocaleString('en-US')}</span></div><div class="tr">${D.d.filter(x=>x.v).map(x=>`<span style="flex:${x.v} 1 0;background:${x.c}"></span>`).join('')}</div><div class="mali"><span>${D.dani} days</span><span>Mean score ${D.prosek}</span></div>`;
+const deo=(n,D)=>`<div class="nas"><span>${n}</span><b>Total ${D.t.toLocaleString('en-US')}</b></div>`+D.d.map(x=>`<div class="st"><span class="z" style="background:${x.c}"></span>${x.n}<b>${x.v.toLocaleString('en-US')}</b></div>`).join('')+`<div class="tr">${D.d.filter(x=>x.v).map(x=>`<span style="flex:${x.v} 1 0;background:${x.c}"></span>`).join('')}</div><div class="mali"><span>${D.dani} days</span><span>Mean score ${D.prosek}</span></div>`;
 rac.innerHTML=`<div class="ime">Anteiku</div><div class="mes"><span>25th ward branch</span><span>${ST.datum}</span></div><div class="crt"></div>${deo('Anime list',ST.anime)}<div class="crt"></div>${deo('Manga list',ST.manga)}<div class="crt"></div><div class="mes"><span>Thank you, come back hungry</span></div>`;
 // kadar animacije zenice dolazi iz adrese: racun.html#3
 const Z=[0,.25,.7,1,.92,1,.75,.45,.2,.06],v=Z[+location.hash.slice(1)||0];
